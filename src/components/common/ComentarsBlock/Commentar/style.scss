@@ -1,0 +1,139 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.comentar {
+  border-radius: 4px;
+  border: solid 1px #e5e9ed;
+  background-color: rgba(255, 255, 255, 0.88);
+  margin-top: 16px;
+
+  .comentar-container {
+    padding: 24px;
+
+    @media screen and (max-width: $sm) {
+      padding: 12px;
+    }
+  }
+
+  .mainPage-author__name {
+    @include continue;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+    word-break: break-word;
+  }
+
+  .commentar-image__block {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    cursor: pointer;
+  }
+
+  .mainPage-author__wrapper {
+    width: 56px;
+    height: 56px;
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 auto;
+    flex: 0 0 auto;
+    img {
+      width: 100%;
+      height: 100%;
+      -o-object-fit: cover;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  }
+
+  .mainPage-author__info {
+    margin-left: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+  }
+
+  .mainPage-time__wrapper {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .mainPage-author__time {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+    margin-left: 8px;
+  }
+
+  .commentar-content {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #45526a;
+    margin-bottom: 0;
+    word-wrap: break-word;
+  }
+
+  .give-answer {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    text-align: right;
+    color: $blue-color;
+    cursor: pointer;
+  }
+}
+
+.show-more {
+  border-top: solid 1px #e5e9ed;
+  padding: 7px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  cursor: pointer;
+  .show-more__inside {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    span {
+      font-family: $ProximaNova;
+      font-size: 18px;
+      line-height: 1.5;
+      color: $blue-color;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+  }
+}
+
+.subcomment-none {
+  display: none !important;
+}
+
+.show-more-less {
+  font-family: $ProximaNova;
+  color: #0e64d6;
+}

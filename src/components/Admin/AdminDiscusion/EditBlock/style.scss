@@ -1,0 +1,19 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.adminEdit-discusion {
+  max-width: 864px;
+  margin: 0 auto;
+  padding: 24px;
+  margin-top: 20px;
+  background-color: #ffffff;
+
+  .adminDiscusion-topic {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 1.23;
+    color: $text-color;
+    margin: 0 0 20px 0;
+  }
+}

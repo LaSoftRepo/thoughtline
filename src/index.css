@@ -1,0 +1,69 @@
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+#root {
+  position: relative;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8f9fa;
+  padding-bottom: 124px;
+  overflow: hidden;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+code {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  user-select: none;
+}
+
+.input-padding-left {
+  padding-left: 20px !important;
+}
+
+.center-btn-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.video-wrapper {
+  width: 100%;
+}
+
+.video-iframe {
+  width: 100%;
+  height: 50vw;
+  max-height: 550px;
+}
+
+.loader {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}

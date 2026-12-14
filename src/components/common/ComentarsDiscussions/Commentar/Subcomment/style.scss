@@ -1,0 +1,45 @@
+.subcomment-block {
+  margin-top: 16px;
+  background-color: #f2f3f5;
+  padding: 16px;
+  border-radius: 4px;
+
+  .subcomment-image__block {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+
+  .subcomment-avatar {
+    min-width: 41px;
+    min-height: 41px;
+    img {
+      width: 100%;
+      height: 100%;
+      max-width: 41px;
+      max-height: 41px;
+      -o-object-fit: cover;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  }
+
+  .subcomment-container {
+    width: 95%;
+    padding-right: 16px;
+  }
+
+  .subcomment-info {
+    width: 100%;
+    margin-left: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: flex-start;
+  }
+}

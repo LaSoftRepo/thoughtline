@@ -1,0 +1,122 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.adminDiscusion-popup {
+  padding: 32px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  .adminDiscusion-popup__title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 1.27;
+    text-align: center;
+    color: $text-color;
+    margin: 0 0 32px 0;
+  }
+
+  .adminDiscusion-popup__input {
+    width: 464px;
+    height: 40px;
+    border-radius: 4px;
+    border: 1px solid #e5e9ed;
+    background-color: #ffffff;
+    padding: 7px 16px;
+
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+
+  .adminDiscusion-popup__input::-webkit-input-placeholder {
+    text-align: center;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+
+  .adminDiscusion-popup__input::-moz-placeholder {
+    text-align: center;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+
+  .adminDiscusion-popup__input:-ms-input-placeholder {
+    text-align: center;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+
+  .adminDiscusion-popup__input::-ms-input-placeholder {
+    text-align: center;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+
+  .adminDiscusion-popup__input::placeholder {
+    text-align: center;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+
+  .adminDiscusion-popup__btns {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    margin-top: 32px;
+    div {
+      @include btn-center;
+      width: 160px;
+      height: 40px;
+      border-radius: 4px;
+      cursor: pointer;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+
+      font-family: $ProximaNova;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 1.5;
+      text-align: center;
+    }
+  }
+
+  .adminDiscusion-popup__cancel {
+    border: solid 1px $blue-color;
+    color: $blue-color;
+  }
+
+  .adminDiscusion-popup__create {
+    background-color: $blue-color;
+    color: #fff;
+  }
+
+  .adminDiscusion-input__error {
+    padding: 0;
+    margin: 0;
+    color: red;
+    font-family: $ProximaNova;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}

@@ -1,0 +1,15 @@
+@import "../../../assets/styless/variables.scss";
+
+.select-region {
+  width: 100%;
+  height: 40px;
+  border-radius: 4px;
+  border: solid 1px #e5e9ed;
+  padding: 0 16px;
+  background-color: #fff;
+
+  font-family: $ProximaNova;
+  font-size: 18px;
+  line-height: 1.5;
+  color: $text-color;
+}

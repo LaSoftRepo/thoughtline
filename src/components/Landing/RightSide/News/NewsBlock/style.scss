@@ -1,0 +1,38 @@
+@import "../../../../../assets/styless/mixins.scss";
+@import "../../../../../assets/styless/variables.scss";
+
+.newsBlock-post {
+  width: 100%;
+  min-height: 152px;
+  -webkit-box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+  box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+  background-color: #ffffff;
+  margin-top: 16px;
+  padding: 16px;
+  padding-bottom: 32px;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  position: relative;
+
+  .newsBlock-span {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+  }
+
+  .newsBlock-author {
+    color: $blue-color;
+    margin-left: 8px;
+  }
+
+  .newsBlock-title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    color: $text-color;
+    margin: 16px 0;
+  }
+}

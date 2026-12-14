@@ -1,0 +1,64 @@
+@import "../../../assets/styless/variables.scss";
+
+.info-bot {
+  width: 96%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 15px;
+  padding-right: 16px;
+
+  .info-time {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+
+    .info-time__text {
+      margin-left: 5px;
+      font-family: $ProximaNova;
+      font-weight: 600;
+      font-size: 12px;
+      line-height: 1.33;
+      color: #7f8fa4;
+    }
+  }
+
+  .info-bot__wrapper {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .info-bot__block {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    img {
+      margin: 0 5px;
+    }
+    time {
+      font-family: $ProximaNova;
+      font-weight: 600;
+      font-size: 12px;
+      line-height: 1.33;
+      color: #7f8fa4;
+    }
+  }
+
+  .info-bot__comment {
+    margin-left: 10px;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "extends": ["react-app"],
+  "plugins": [],
+  "rules": {
+    "semi": [2, "never"],
+    "no-nested-ternary": ["error"],
+    "no-var": ["error"],
+    "prefer-const": ["error"]
+  },
+  "settings": {
+    "import/resolver": {
+      "node": {
+        "moduleDirectory": ["node_modules", "src/"]
+      }
+    }
+  }
+}

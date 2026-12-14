@@ -1,0 +1,90 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.discussion-block {
+  display: block;
+  padding: 16px;
+  margin-top: 16px;
+  background-color: #fff;
+
+  .discussion-block__title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    color: $text-color;
+    margin: 0;
+    margin-bottom: 16px;
+    word-break: break-word;
+  }
+
+  .discussion-block__text {
+    font-family: $ProximaNova;
+    font-size: 16px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.5;
+    letter-spacing: normal;
+    color: $text-color;
+    margin: 0;
+    word-break: break-word;
+  }
+
+  .discussion-block__wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding-top: 16px;
+  }
+
+  .discussion-block__time {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    height: 24px;
+    color: #7f8fa4;
+
+    img {
+      margin-right: 8px;
+    }
+  }
+
+  .discussion-block__info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+  }
+
+  .discussion-counter {
+    margin-left: 8px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+
+    img {
+      margin-right: 8px;
+    }
+  }
+}

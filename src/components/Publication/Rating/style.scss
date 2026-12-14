@@ -1,0 +1,139 @@
+@import "../../../assets/styless/variables.scss";
+
+.circulate {
+  user-select: none;
+  display: flex;
+  align-items: center;
+  position: relative;
+  .circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    border: 2px solid $blue-color;
+    background: white;
+    box-shadow: 0 2px 150px rgba(0, 0, 0, 0.2);
+    background: $blue-color;
+    position: relative;
+    overflow: hidden;
+    transform: translateZ(0);
+
+    .wave {
+      opacity: 0.4;
+      position: absolute;
+      top: -50%;
+      left: 50%;
+      background: white;
+      width: 200px;
+      height: 200px;
+      margin-left: -100px;
+      margin-top: -155px;
+      border-radius: 46%;
+      transform: 3s;
+      animation: humming 2.5s infinite linear;
+      animation-play-state: paused;
+      z-index: 3;
+    }
+
+    .wave._three {
+      animation: humming 5000ms infinite linear;
+      animation-play-state: paused;
+    }
+
+    .wave._two {
+      opacity: 1;
+      background: white;
+      animation: humming 9000ms infinite linear;
+      animation-play-state: paused;
+    }
+  }
+
+  .box:after {
+    content: "";
+    display: block;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 11;
+    transform: translate3d(0, 0, 0);
+  }
+
+  @keyframes humming {
+    from {
+      transform: rotate(0deg);
+    }
+    from {
+      transform: rotate(360deg);
+    }
+  }
+
+  .circulate-title {
+    color: #7f8fa4;
+    margin-left: 10px;
+    font-size: 14px;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    position: absolute;
+    left: 100%;
+  }
+
+  .circulate-clear {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+  }
+
+  .circle-blocked {
+    pointer-events: none;
+  }
+
+  &:hover,
+  &:active {
+    .circulate-clear {
+      display: block;
+      transition: 1s;
+      transition-delay: 0.2s;
+      transform: translate(-200%, -50%);
+    }
+    .wave {
+      animation-play-state: running;
+    }
+
+    .wave._two {
+      animation-play-state: running;
+    }
+
+    .wave._three {
+      animation-play-state: running;
+    }
+  }
+  .circulate-def {
+    width: 32px;
+    height: 32px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .back-icon {
+    z-index: 5;
+    clip: rect(0px, 50px, 50px, 0px);
+  }
+
+  .front-icon {
+    z-index: 6;
+    clip: rect(0px, 50px, 50px, 0px);
+  }
+
+  .special-block {
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}

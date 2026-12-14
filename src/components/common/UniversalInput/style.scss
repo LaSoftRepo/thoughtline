@@ -1,0 +1,69 @@
+@import "../../../assets/styless/variables.scss";
+
+.input-block {
+  max-width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  margin-top: 16px;
+
+  .label-text {
+    height: 24px;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.71;
+    color: #7f8fa4;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+
+  .form-input {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #e5e9ed;
+    border-radius: 4px;
+
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+    padding: 0 20px;
+    &.border-red {
+      border: 1px solid $error-border;
+    }
+  }
+
+  .div-wrapper {
+    width: 100%;
+  }
+
+  .pos-relative {
+    position: relative;
+  }
+
+  .newPassError {
+    min-height: 20px;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #ed1c24;
+  }
+
+  .input-img {
+    position: absolute;
+    right: 4%;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+}

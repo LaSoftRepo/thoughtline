@@ -1,0 +1,6 @@
+@import '../../../../assets/styless/mixins.scss';
+
+.errorPopup {
+    @include title;
+    padding: 20px 30px;
+}

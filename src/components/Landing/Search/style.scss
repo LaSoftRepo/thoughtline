@@ -1,0 +1,18 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.search-page {
+  width: $center-size;
+
+  .search-page__empty {
+    width: 100%;
+  }
+
+  .search-emty__text {
+    font-family: $ProximaNova;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    color: #7f8fa4;
+  }
+}

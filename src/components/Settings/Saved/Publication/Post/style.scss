@@ -1,0 +1,60 @@
+@import "../../../../../assets/styless/variables.scss";
+
+.saved-block__author {
+  font-family: $ProximaNova;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.33;
+  margin: 0 0 15px 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  .saved-block__text {
+    color: #7f8fa4;
+  }
+  .saved-block__name {
+    color: $blue-color;
+    cursor: pointer;
+    margin-left: 8px;
+  }
+}
+
+.bookmark-info {
+  position: relative;
+}
+
+.bookmark-bot {
+  width: 98%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  padding-right: 20px;
+  position: absolute;
+  bottom: 10px;
+
+  .bookmark-bot__wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+  .bookmark-bot__block {
+    margin-left: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    span {
+      font-family: $ProximaNova;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.33;
+      color: #7f8fa4;
+      margin-left: 8px;
+    }
+  }
+}

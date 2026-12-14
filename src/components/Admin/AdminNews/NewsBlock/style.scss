@@ -1,0 +1,77 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.adminNews-row {
+  td {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+  }
+
+  &__period {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+  &__title {
+    @include cut;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+  &__status {
+    font-family: $ProximaNova;
+    font-size: 12px;
+    line-height: 1.33;
+    color: $blue-color;
+  }
+  .administrators-show__more {
+    -webkit-transform: rotate(90deg);
+    -ms-transform: rotate(90deg);
+    transform: rotate(90deg);
+    cursor: pointer;
+  }
+
+  .admin-space__absolute {
+    position: relative;
+  }
+
+  .admin-news__popup {
+    position: absolute;
+    list-style-type: none;
+    margin: 0;
+
+    width: auto;
+    height: auto;
+    -webkit-box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+    box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+    background-color: #ffffff;
+    list-style-type: none;
+    padding: 16px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 10;
+  }
+
+  .administrators-popup__item {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+    cursor: pointer;
+    &:hover {
+      font-weight: bold;
+    }
+  }
+}

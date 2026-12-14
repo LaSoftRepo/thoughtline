@@ -1,0 +1,42 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.saved-img__wrapper {
+  max-width: 436px;
+  margin-bottom: 40px;
+  img {
+    width: 100%;
+  }
+}
+
+.no-saved__publication {
+  font-family: $ProximaNova;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  color: #7f8fa4;
+  margin-bottom: 32px;
+}
+
+.saved-empty {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.saved-publ {
+  width: 100%;
+  max-width: 864px;
+
+  @media screen and (max-width: $sm) {
+    padding: 0 16px;
+  }
+}

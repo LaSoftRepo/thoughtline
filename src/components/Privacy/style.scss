@@ -1,0 +1,73 @@
+@import "../../assets/styless/mixins.scss";
+@import "../../assets/styless//variables.scss";
+
+.terms-of-use-block {
+  @include contentSize;
+  padding: 0 20px;
+
+  .terms-title {
+    font-family: $ProximaNova;
+    line-height: 1.5;
+    color: $text-color;
+  }
+
+  .thoughtline-info-mail {
+    color: $blue-color;
+  }
+}
+
+.terms-of-use-block {
+  @include contentSize;
+  padding: 0 20px;
+}
+
+.thoughtline-info-mail {
+  color: $blue-color;
+}
+
+.terms-section__paragraph {
+  width: 100%;
+  font-family: $ProximaNova;
+  font-size: 16px;
+  line-height: 1.5;
+  color: $text-color;
+  text-align: justify;
+}
+
+.terms-line {
+  border: 1px solid #e5e9ed;
+  width: 100%;
+}
+
+.terms-second-line {
+  margin: 26px 0;
+}
+
+.terms-rulles-list {
+  li {
+    list-style-type: none;
+    position: relative;
+    font-weight: normal;
+    &:before {
+      content: "";
+      background-color: $blue-color;
+      position: absolute;
+      top: 12px;
+      left: -15px;
+      transform: translateY(-50%);
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      margin: 0 10px 0 0;
+    }
+  }
+}
+
+.terms-list {
+  li {
+    list-style-type: none;
+    position: relative;
+    font-weight: normal;
+  }
+}

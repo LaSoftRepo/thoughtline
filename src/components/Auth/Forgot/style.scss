@@ -1,0 +1,63 @@
+@import "../../../assets//styless//variables.scss";
+
+.forgot-wrapper {
+  .forgot-titile {
+    width: 361px;
+    font-family: $ProximaNova;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.71;
+    letter-spacing: normal;
+    text-align: center;
+    color: $text-color;
+    margin: 0 auto;
+    margin-top: 24px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    @media screen and (max-width: 432px) {
+      width: 95%;
+    }
+  }
+
+  .hidden-text {
+    width: 361px;
+    font-family: $ProximaNova;
+    font-size: 16px;
+    font-weight: normal;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.71;
+    letter-spacing: normal;
+    text-align: center;
+    color: $text-color;
+    margin: 0 auto;
+    margin-top: 24px;
+    @media screen and (max-width: 432px) {
+      width: 95%;
+    }
+    opacity: 0;
+  }
+
+  .visibility {
+    opacity: 1;
+  }
+
+  .none {
+    opacity: 0;
+  }
+
+  .back-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+  }
+
+  .forgot-btn-wrapper {
+    display: flex;
+    justify-content: center;
+  }
+}

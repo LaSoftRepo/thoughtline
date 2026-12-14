@@ -1,0 +1,7 @@
+@import "../../assets/styless/variables.scss";
+
+.laptop-userInfo__wrapper {
+  @media screen and (max-width: $lg) {
+    display: none;
+  }
+}

@@ -1,0 +1,21 @@
+@import "../../assets/styless/variables.scss";
+@import "../../assets/styless/mixins.scss";
+
+.settings-container {
+  @include contentSize;
+  padding: 0 7px;
+  padding-top: 22px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+
+  @media screen and (max-width: $lg) {
+    max-width: $sm;
+    padding: 0;
+  }
+
+  @media screen and (max-width: $sm) {
+    max-width: 100%;
+    padding: 0;
+  }
+}

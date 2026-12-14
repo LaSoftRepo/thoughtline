@@ -1,0 +1,132 @@
+@import '../../assets/styless/variables.scss';
+@import '../../assets/styless/mixins.scss';
+
+.main-news__page {
+  @include contentSize;
+  padding: 0 6px;
+  margin-top: 20px;
+
+  @media screen and (max-width: $lg) {
+    max-width: $sm;
+  }
+
+  .news-avatar {
+    position: relative;
+  }
+
+  .news-avatar__img {
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+
+  div.news-editor {
+    margin-top: 0;
+  }
+
+  div.editor {
+    padding: 0px 5px;
+  }
+
+  .news-content {
+    max-width: $post-width;
+    margin: 0 auto;
+    margin-top: 24px;
+  }
+
+  .main-news__text {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+  }
+
+  .main-news__fullName {
+    color: $blue-color;
+    margin-left: 9px;
+  }
+
+  .news-content__title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1.23;
+    color: $text-color;
+    margin: 20px 0;
+  }
+
+  .news-content__statistic {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+
+    .news-time {
+      display: -webkit-inline-box;
+      display: -ms-inline-flexbox;
+      display: inline-flex;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+
+      .news-time__text {
+        margin-left: 5px;
+        font-family: $ProximaNova;
+        font-weight: 600;
+        font-size: 12px;
+        line-height: 1.33;
+        color: #7f8fa4;
+      }
+    }
+
+    .news-bot__wrapper {
+      display: -webkit-inline-box;
+      display: -ms-inline-flexbox;
+      display: inline-flex;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+    }
+
+    .news-bot__block {
+      display: -webkit-inline-box;
+      display: -ms-inline-flexbox;
+      display: inline-flex;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+      img {
+        margin: 0 5px;
+      }
+      span {
+        font-family: $ProximaNova;
+        font-weight: 600;
+        font-size: 12px;
+        line-height: 1.33;
+        color: #7f8fa4;
+      }
+    }
+
+    .news-bot__comment {
+      margin-left: 10px;
+    }
+  }
+
+  .news-editor {
+    margin-top: 28px;
+    max-height: 100%;
+
+    @media screen and (max-width: $sm) {
+      min-height: 0;
+      max-height: auto;
+    }
+
+    .modal-btns {
+      display: none !important;
+    }
+  }
+}

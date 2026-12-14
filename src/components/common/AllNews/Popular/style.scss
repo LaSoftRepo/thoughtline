@@ -1,0 +1,13 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.popular-newsBlock-post {
+  margin-top: 0;
+  margin-bottom: 32px;
+  display: block;
+  min-height: 140px;
+
+  @media screen and (max-width: $sm) {
+    width: 100%;
+  }
+}

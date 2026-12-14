@@ -1,0 +1,208 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.userPoll-popup {
+  padding: 36px 32px;
+
+  @media screen and (max-width: $sm) {
+    padding: 16px 12px;
+  }
+
+  .userPoll-title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 1.27;
+    text-align: center;
+    color: $text-color;
+    margin: 0;
+  }
+
+  .userPoll-data {
+    margin: 16px 0 32px 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    img {
+      margin-right: 8px;
+    }
+
+    font-family: $ProximaNova;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+  }
+
+  .userPoll-choice {
+    width: 464px;
+    height: 40px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 16px;
+    -webkit-box-flex: 1;
+    -ms-flex-positive: 1;
+    flex-grow: 1;
+    border-radius: 4px;
+    border: solid 1px #e5e9ed;
+    margin-bottom: 8px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    position: relative;
+    z-index: 11;
+
+    @media screen and (max-width: $sm) {
+      width: 100%;
+    }
+
+    &__text {
+      position: absolute;
+      @include cut;
+      max-width: 75%;
+      font-family: $ProximaNova;
+      font-size: 18px;
+      line-height: 1.5;
+      color: $text-color;
+      text-align: left;
+      z-index: 10;
+    }
+
+    &__stat {
+      @include btn-center;
+      background-color: #000;
+      border-radius: 40%;
+      padding: 1px 5px;
+
+      font-family: $ProximaNova;
+      font-weight: 600;
+      font-size: 12px;
+      line-height: 1.33;
+      color: #ffffff;
+    }
+    &:hover {
+      -webkit-box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+      box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+    }
+
+    &:hover .userPoll-choice__text {
+      font-family: $ProximaNova;
+      font-weight: 600;
+    }
+  }
+
+  .userPoll-choice__wrapper {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    position: absolute;
+    right: 16px;
+    z-index: 10;
+    img {
+      margin-right: 4px;
+    }
+  }
+
+  .userPoll-progress-bar {
+    height: 100%;
+    position: absolute;
+    background-color: #e5e9ed;
+    top: 0;
+    left: 0;
+  }
+
+  .userPoll-voted {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    .userPoll-voted__text {
+      font-family: $ProximaNova;
+      font-size: 12px;
+      line-height: 1.33;
+      margin: 25px 0 25px 0;
+      color: #7f8fa4;
+      cursor: pointer;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .userPoll-voted__container {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    position: relative;
+    margin-right: 16px;
+  }
+
+  .voted-randoms-guys {
+    width: 30px;
+    height: 30px;
+    -o-object-fit: cover;
+    object-fit: cover;
+    margin-left: -13px;
+    border-radius: 50%;
+    &:hover {
+      -webkit-transform: scale(1.1);
+      -ms-transform: scale(1.1);
+      transform: scale(1.1);
+    }
+  }
+
+  .userPoll-socials {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+
+    .userPoll-social__btn {
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+
+    .userPoll-social__facebook {
+      margin-right: 14px;
+      &:hover {
+        background-color: $blue-color !important;
+      }
+    }
+
+    .userPoll-social__google:hover {
+      background-color: red !important;
+    }
+  }
+}

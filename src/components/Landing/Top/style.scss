@@ -1,0 +1,60 @@
+@import "../../../assets/styless/variables.scss";
+
+.top-posts__margin {
+  margin-top: 20px;
+}
+
+.top-block {
+  .top-list {
+    padding: 0;
+    list-style-type: none;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    .top-list__item {
+      margin-right: 10px;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      font-family: $ProximaNova;
+      font-weight: 600;
+      font-size: 12px;
+      line-height: 1.33;
+      color: #7f8fa4;
+      &:nth-child(odd) {
+        cursor: pointer;
+      }
+    }
+    .top-list__active {
+      color: $blue-color;
+    }
+  }
+}
+
+.landing-top__posts {
+  margin-top: 28px;
+
+  .infinite-scroll-component {
+    overflow: hidden;
+  }
+
+  @media screen and (max-width: $lg) {
+    margin-top: 0;
+  }
+}
+
+.empty-publication-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.empty-publication-text {
+  font-family: $ProximaNova;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #7f8fa4;
+  margin-top: 32px;
+}

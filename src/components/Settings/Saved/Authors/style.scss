@@ -1,0 +1,14 @@
+@import "../../../../assets/styless/variables.scss";
+
+.bookmark-authors {
+  width: 100%;
+  max-width: 864px;
+  padding: 16px 48px;
+  -webkit-box-shadow: 0 7px 18px -1px rgba(0, 0, 0, 0.13);
+  box-shadow: 0 7px 18px -1px rgba(0, 0, 0, 0.13);
+  background-color: #ffffff;
+
+  @media screen and (max-width: $lg) {
+    padding: 16px;
+  }
+}

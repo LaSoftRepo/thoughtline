@@ -1,0 +1,105 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.admin-one__name {
+  @include cut;
+  max-width: 160px;
+  font-family: $ProximaNova;
+  font-size: 18px;
+  line-height: 1.5;
+  color: $text-color;
+}
+
+.admin-one__lastname {
+  @include cut;
+  max-width: 220px;
+  font-family: $ProximaNova;
+  font-size: 18px;
+  line-height: 1.5;
+  color: $text-color;
+}
+
+.admin-one__mail {
+  @include cut;
+  max-width: 400px;
+  font-family: $ProximaNova;
+  font-size: 18px;
+  line-height: 1.5;
+  color: $blue-color;
+}
+
+.administrator-status__text {
+  font-family: $ProximaNova;
+  font-weight: 600;
+  min-width: 75px;
+  font-size: 12px;
+  line-height: 1.33;
+  color: #7f8fa4;
+}
+
+.administrators-status__block {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  position: relative;
+
+  .admim-status__absolute {
+    position: relative;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: end;
+    -ms-flex-align: end;
+    align-items: flex-end;
+  }
+
+  .administrators-show__more {
+    -webkit-transform: rotate(90deg);
+    -ms-transform: rotate(90deg);
+    transform: rotate(90deg);
+    cursor: pointer;
+  }
+
+  .administrators-popup {
+    width: 224px;
+    -webkit-box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+    box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+    background-color: #ffffff;
+    list-style-type: none;
+    padding: 16px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    position: absolute;
+    top: 100%;
+    right: -0;
+    z-index: 10;
+  }
+
+  .administrators-popup__item {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+    cursor: pointer;
+    &:hover {
+      font-weight: bold;
+    }
+  }
+
+  .administrators-item__delete {
+    color: red;
+  }
+}

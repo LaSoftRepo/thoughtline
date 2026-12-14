@@ -1,0 +1,88 @@
+@import "../../assets/styless/mixins.scss";
+@import "../../assets/styless/variables.scss";
+
+.donate-page {
+  @include contentSize;
+  display: flex;
+  flex-wrap: wrap;
+
+  @media screen and(max-width: 900px) {
+    flex-direction: column;
+  }
+
+  .donate-info-logo {
+    width: 100%;
+  }
+
+  .donate-blocks {
+    width: 50%;
+    display: flex;
+    padding: 30px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    @media screen and(max-width: 900px) {
+      width: 100%;
+    }
+    @media screen and(max-width: 500px) {
+      padding: 10px;
+    }
+  }
+
+  .donate-info-side {
+    @media screen and(max-width: 500px) {
+      padding: 0 40px !important;
+    }
+
+    @media screen and(max-width: 900px) {
+      order: 2;
+    }
+  }
+
+  .donate-p-description {
+    width: 100%;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 27px;
+    color: $text-color;
+    &::first-letter {
+      font-weight: bold;
+    }
+  }
+
+  .donate-thoughtline-goal {
+    display: flex;
+    width: 100%;
+    align-items: center;
+  }
+
+  .donate-goal-title {
+    font-family: $ProximaNova;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 28px;
+    color: $text-color;
+    margin: 0 0 0 5px;
+
+    @media screen and(max-width: 900px) {
+      display: none;
+    }
+  }
+
+  .donate-star {
+    width: 100%;
+  }
+
+  .donate-payment-side {
+    background-color: #fff;
+    justify-content: flex-start;
+
+    @media screen and(max-width: 900px) {
+      order: 1;
+    }
+
+    #liqpay {
+      width: 100%;
+    }
+  }
+}

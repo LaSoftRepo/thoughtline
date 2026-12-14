@@ -1,0 +1,46 @@
+@import "../../assets/styless/mixins.scss";
+@import "../../assets/styless/variables.scss";
+
+.header-about-us {
+  @include contentSize;
+  padding: 16px 7px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  transform: translateX(-50%);
+  top: 0;
+  left: 50%;
+
+  @media screen and (max-width: $sm) {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.h-a {
+  display: flex;
+  align-items: flex-end;
+  &-logo {
+    width: 90px;
+    height: 23px;
+  }
+
+  @media screen and (max-width: $sm) {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &-title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #7f8fa4;
+    margin-left: 30px;
+
+    @media screen and (max-width: $sm) {
+      margin: 10px 0;
+    }
+  }
+}

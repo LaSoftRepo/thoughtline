@@ -1,0 +1,29 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.download-btn {
+  @include btn-center;
+  cursor: pointer;
+
+  font-family: $ProximaNova;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+
+  &.btn-cancel {
+    width: 112px;
+    height: 40px;
+    border-radius: 4px;
+    border: solid 1px $blue-color;
+    color: $blue-color;
+  }
+
+  &.btn-type {
+    width: 96px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: $blue-color;
+    margin-left: 8px;
+    color: #ffffff;
+  }
+}

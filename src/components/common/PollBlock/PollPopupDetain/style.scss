@@ -1,0 +1,24 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.pollDetails {
+  padding: 32px;
+  width: 528px;
+
+  @media screen and (max-width: $sm) {
+    width: 100%;
+  }
+
+  .pollDetails-voted {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 1.27;
+    text-align: center;
+    color: $text-color;
+    margin-bottom: 64px;
+    @media screen and (max-width: $sm) {
+      margin-bottom: 32px;
+    }
+  }
+}

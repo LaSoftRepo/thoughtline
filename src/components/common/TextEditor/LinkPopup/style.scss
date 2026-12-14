@@ -1,0 +1,46 @@
+@import "../../../../assets//styless/mixins.scss";
+@import "../../../../assets//styless/variables.scss";
+
+.linkPopup {
+  max-width: 528px;
+  height: auto;
+  -webkit-box-shadow: 0 7px 18px -1px rgba(0, 0, 0, 0.13);
+  box-shadow: 0 7px 18px -1px rgba(0, 0, 0, 0.13);
+  background-color: #ffffff;
+  padding: 48px;
+
+  .linkPopup-title {
+    @include title;
+    margin-top: 0;
+  }
+
+  .linkPopup-btns {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  .linkPopup-btn {
+    @include center;
+    width: 208px;
+    height: 40px;
+    border-radius: 4px;
+    border: solid 1px $blue-color;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    color: $blue-color;
+    cursor: pointer;
+  }
+
+  .linkPopup-btn__success {
+    background-color: $blue-color;
+    color: #fff;
+    margin-left: 32px;
+  }
+}

@@ -1,0 +1,17 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.right-side {
+  width: 304px;
+  margin-left: 32px;
+  order: 3;
+
+  @media screen and (max-width: $lg) {
+    display: none;
+  }
+
+  .author-title {
+    @include title;
+    margin: 0 0 22px 0;
+  }
+}

@@ -1,0 +1,200 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.adminPoll-popup {
+  .adminPoll-popup__choose {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #7f8fa4;
+  }
+
+  .adminDiscussion-question__error {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    font-family: $ProximaNova;
+    font-size: 12px;
+    min-height: 18px;
+    margin: 0;
+    color: red;
+  }
+
+  .dasher-red {
+    border: 1px dashed red;
+  }
+
+  .adminPoll-popup__input {
+    margin-bottom: 8px;
+  }
+
+  .adminPoll-popup__period {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin-bottom: 32px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    cursor: pointer;
+
+    font-family: $ProximaNova;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+    img {
+      margin-right: 8px;
+    }
+  }
+
+  .datapicker-wrapper {
+    width: auto;
+    height: 20px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .react-datepicker__input-container {
+    height: 20px;
+  }
+
+  .adminPoll-popup__period {
+    width: 80px;
+    height: 20px;
+  }
+
+  .adminDiscusion-add__choice {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    color: $blue-color;
+    img {
+      margin-right: 8px;
+    }
+  }
+
+  .react-datepicker__header {
+    background-color: #fff;
+    border: none;
+  }
+
+  .react-datepicker__day-name {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 10px;
+    color: #7f8fa4;
+  }
+
+  .react-datepicker__month {
+    margin-top: 0;
+  }
+
+  .react-datepicker__day {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 14px;
+    color: $text-color;
+  }
+
+  .react-datepicker__day--disabled {
+    color: #bfc7d1;
+  }
+
+  .react-datepicker__navigation {
+    width: 24px;
+    height: 24px;
+  }
+
+  .react-datepicker__navigation--previous {
+    border: none;
+    background-image: url("../../../../assets/svg/chevron-left.svg");
+    background-size: cover;
+  }
+
+  .react-datepicker__navigation--next {
+    border: none;
+    background-image: url("../../../../assets/svg/chevron-right.svg");
+    background-size: cover;
+  }
+
+  .react-datepicker__current-month {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.71;
+    color: $text-color;
+  }
+
+  .react-datepicker__day--selected {
+    border-radius: 50%;
+    background-color: $blue-color;
+    color: #fff;
+  }
+
+  .adminPoll-popup__input::-webkit-input-placeholder {
+    text-align: left;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+
+  .adminPoll-popup__input::-moz-placeholder {
+    text-align: left;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+
+  .adminPoll-popup__input:-ms-input-placeholder {
+    text-align: left;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+
+  .adminPoll-popup__input::-ms-input-placeholder {
+    text-align: left;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+
+  .adminPoll-popup__input::placeholder {
+    text-align: left;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+  }
+}

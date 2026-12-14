@@ -1,0 +1,65 @@
+@import "../../../assets/styless/variables.scss";
+@import "../../../assets/styless/mixins.scss";
+
+.region-side {
+  width: 528px;
+  order: 2;
+
+  @media screen and (max-width: $sm) {
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  .category-settings {
+    margin-bottom: 10px;
+  }
+
+  .region-side__title {
+    @include title;
+    margin-top: 0;
+  }
+
+  .top-list {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    list-style-type: none;
+    padding: 0;
+  }
+
+  .top-list__item {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+    margin-right: 8px;
+    cursor: pointer;
+  }
+
+  .top-list__active {
+    color: $blue-color;
+  }
+
+  .category-input {
+    width: 176px;
+    height: 25px;
+    border: none;
+    background-color: #f8f9fa;
+    outline: none;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+    @media screen and (max-width: $lg) {
+      width: 80%;
+    }
+  }
+
+  .category-input[placeholder] {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+}

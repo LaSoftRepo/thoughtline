@@ -1,0 +1,47 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.messages-wrapper {
+  @include contentSize;
+  padding: 0 7px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.message-empty__block {
+  max-width: 475px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  margin: 0 auto;
+  margin-top: 32px;
+
+  .message-empty__text {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+    color: #7f8fa4;
+  }
+
+  .messages-empty__btn {
+    @include btn-center;
+    width: 224px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: $blue-color;
+    margin: 0 auto;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #ffffff;
+  }
+}

@@ -1,0 +1,40 @@
+@import "../../../assets/styless/variables.scss";
+
+.messageArea-place {
+  resize: none;
+  overflow-y: auto;
+  line-height: 24px;
+  font-family: $ProximaNova;
+  font-size: 18px;
+  color: $text-color;
+  width: 100%;
+  min-height: 72px;
+  border-radius: 4px;
+  padding: 23px 50px 22px 34px;
+  border: solid 1px #e5e9ed;
+  background-color: #ffffff;
+  text-align: justify;
+
+  &::-webkit-input-placeholder {
+    color: #bfc7d1;
+  }
+
+  &::-moz-placeholder {
+    color: #bfc7d1;
+  }
+
+  &:-ms-input-placeholder {
+    color: #bfc7d1;
+  }
+
+  &::-ms-input-placeholder {
+    color: #bfc7d1;
+  }
+
+  &::placeholder {
+    color: #bfc7d1;
+  }
+  &:focus {
+    outline: none;
+  }
+}

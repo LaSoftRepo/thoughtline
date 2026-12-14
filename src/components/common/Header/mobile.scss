@@ -1,0 +1,247 @@
+@import "../../../assets/styless/variables.scss";
+@import "../../../assets/styless/mixins.scss";
+
+.user-header {
+  height: 72px;
+  .header-hamburger {
+    display: none;
+    @media screen and (max-width: $lg) {
+      display: block;
+    }
+  }
+
+  .nav-icon {
+    margin: 1em;
+    width: 40px;
+    cursor: pointer;
+    display: none;
+    @media screen and (max-width: $lg) {
+      display: block;
+    }
+  }
+
+  .nav-icon:after,
+  .nav-icon:before,
+  .nav-icon div {
+    background-color: black;
+    border-radius: 3px;
+    content: "";
+    display: block;
+    height: 5px;
+    margin: 7px 0;
+    -webkit-transition: all 0.2s ease-in-out;
+    -o-transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .nav-icon__open:after,
+  .nav-icon__open:before,
+  .nav-icon__open div {
+    background-color: $blue-color;
+  }
+
+  .nav-icon__open:before {
+    -webkit-transform: translateY(12px) rotate(135deg);
+    -ms-transform: translateY(12px) rotate(135deg);
+    transform: translateY(12px) rotate(135deg);
+  }
+
+  .nav-icon__open:after {
+    -webkit-transform: translateY(-12px) rotate(-135deg);
+    -ms-transform: translateY(-12px) rotate(-135deg);
+    transform: translateY(-12px) rotate(-135deg);
+  }
+
+  .nav-icon__open > div {
+    -webkit-transform: scale(0);
+    -ms-transform: scale(0);
+    transform: scale(0);
+  }
+
+  .hamburger-block {
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+    position: absolute;
+    -webkit-transform: translateX(-150%);
+    -ms-transform: translateX(-150%);
+    transform: translateX(-150%);
+    -webkit-transition: 0.6s;
+    -o-transition: 0.6s;
+    transition: 0.6s;
+  }
+
+  .hamburger-block__open {
+    -webkit-transform: translateX(0);
+    -ms-transform: translateX(0);
+    transform: translateX(0);
+    padding: 32px 16px;
+  }
+
+  .hamburger-profile {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    .hamburger-avatar {
+      width: 48px;
+      height: 48px;
+      -o-object-fit: contain;
+      object-fit: contain;
+      border-radius: 50%;
+      margin-right: 16px;
+    }
+
+    .hamburger-fullName {
+      @include cut;
+      max-width: 70vw;
+      display: block;
+      font-family: $ProximaNova;
+      font-weight: 600;
+      font-size: 22px;
+      line-height: 1.27;
+      color: $text-color;
+      margin: 0;
+    }
+  }
+
+  .hamburger-list {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    margin-bottom: 24px;
+  }
+
+  .hamburger-item {
+    margin-top: 23px;
+  }
+
+  .hamburger-link {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    max-width: 250px;
+  }
+
+  .hamburger-link__left {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+
+    img {
+      width: 24px;
+      height: 24px;
+      -o-object-fit: contain;
+      object-fit: contain;
+      margin-right: 8px;
+    }
+  }
+
+  .hamburger-link__right {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    width: 24px;
+    height: 24px;
+    background-color: red;
+    border-radius: 50%;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #ffffff;
+  }
+
+  .hamburger-popups {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    color: $blue-color;
+    padding-left: 32px;
+    margin-bottom: 2px;
+  }
+
+  .hamburger-container__btns {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+  }
+
+  .hamburger-exit {
+    @include btn-center;
+    width: 288px;
+    height: 40px;
+    border-radius: 4px;
+    border: solid 1px #7f8fa4;
+    margin-top: 24px;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #7f8fa4;
+  }
+
+  .hamburger-donate-wrapper {
+    width: 288px;
+    margin-top: 20px;
+  }
+
+  .hamburger-socials {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin-top: 24px;
+    max-width: 310px;
+  }
+
+  .hamburger-social__icon {
+    width: 24px;
+    height: 24px;
+    -o-object-fit: cover;
+    object-fit: cover;
+    background-color: $text-color;
+    &:focus,
+    &:active {
+      background-color: $blue-color;
+    }
+    &:last-of-type {
+      margin-left: 10px;
+    }
+  }
+}

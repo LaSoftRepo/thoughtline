@@ -1,0 +1,93 @@
+@import "../../../assets//styless/mixins.scss";
+@import "../../../assets//styless/variables.scss";
+
+.workshop {
+  max-width: 864px;
+
+  @media screen and (max-width: $lg) {
+    margin: 0 auto;
+    margin-top: 22px;
+  }
+
+  @media screen and (max-width: $sm) {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .workshop-logo {
+    max-width: 402px;
+    display: block;
+    margin: 0 auto;
+    @media screen and (max-width: $sm) {
+      padding: 0 16px;
+    }
+  }
+
+  .workshop-img {
+    width: 100%;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+
+  .workshop-text {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+    color: #7f8fa4;
+    margin-bottom: 32px;
+  }
+
+  .workshop-btns {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    @media screen and (max-width: $lg) {
+      -ms-flex-wrap: nowrap;
+      flex-wrap: nowrap;
+      -webkit-box-orient: vertical;
+      -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+      flex-direction: column;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+      padding: 0 16px;
+    }
+  }
+
+  .workshop-btn {
+    @include center;
+    width: 224px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: $blue-color;
+    cursor: pointer;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: center;
+    color: #ffffff;
+    &:nth-child(even) {
+      margin: 0 24px;
+    }
+
+    @media screen and (max-width: $lg) {
+      width: 100%;
+      max-width: 320px;
+      &:nth-child(even) {
+        margin: 10px 0;
+      }
+    }
+
+    &.workshop-btn__noActive {
+      opacity: 0.5;
+      pointer-events: none;
+    }
+  }
+}

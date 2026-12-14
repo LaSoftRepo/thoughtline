@@ -1,0 +1,58 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.adminDiscusion-row {
+  .adminDiscusion-space__absolute {
+    position: relative;
+  }
+
+  .admin-discusion__popup {
+    width: 224px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    background-color: #fff;
+    position: absolute;
+    list-style-type: none;
+    padding: 11px 16px;
+    margin: 0;
+    top: 100%;
+    right: 0;
+    z-index: 1;
+  }
+
+  .adminDiscusion-popup__item {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    cursor: pointer;
+    &:not(:last-of-type) {
+      margin-bottom: 15px;
+      color: $text-color;
+    }
+  }
+
+  .adminDiscusion-show__more {
+    -webkit-transform: rotate(90deg);
+    -ms-transform: rotate(90deg);
+    transform: rotate(90deg);
+    cursor: pointer;
+  }
+
+  .adminDiscusion-archive {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    color: #7f8fa4;
+  }
+
+  .adminDiscusion-row__data,
+  .adminDiscusion-row__topic {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+}

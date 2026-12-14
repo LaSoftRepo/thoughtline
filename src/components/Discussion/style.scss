@@ -1,0 +1,20 @@
+@import "../../assets/styless/mixins.scss";
+@import "../../assets/styless/variables.scss";
+
+.landing-discussion {
+  max-width: $post-width;
+  margin: 0 auto;
+  background-color: #ffffff;
+  margin-top: 20px;
+  padding: 24px;
+
+  .landing-discussion__title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 1.23;
+    color: $text-color;
+    margin: 0;
+    word-break: break-word;
+  }
+}

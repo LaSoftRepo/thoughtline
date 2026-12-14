@@ -1,0 +1,169 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.user-info {
+  width: 304px;
+  -webkit-box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+  box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+  background-color: #ffffff;
+  padding: 16px;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  position: relative;
+  margin-right: 32px;
+
+  @media screen and (max-width: $lg) {
+    width: calc(100% - 32px);
+    margin-right: 0;
+    margin: 0;
+  }
+
+  .user-img__container {
+    width: 156px;
+    height: 156px;
+    border-radius: 50%;
+    margin-bottom: 16px;
+    img {
+      width: 100%;
+      height: 100%;
+      -o-object-fit: cover;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  }
+
+  .user-addToBookMark {
+    position: absolute;
+    cursor: pointer;
+    right: 20px;
+    top: 20px;
+    .user-favorite__list {
+      height: 56px;
+      margin: 0;
+      padding: 0;
+      display: none;
+      position: absolute;
+      white-space: nowrap;
+      list-style-type: none;
+      padding: 16px 24px;
+      background-color: #ffffff;
+      -webkit-box-shadow: 0 7px 18px -1px rgba(0, 0, 0, 0.13);
+      box-shadow: 0 7px 18px -1px rgba(0, 0, 0, 0.13);
+
+      @media screen and (max-width: $lg) {
+        right: -20px;
+      }
+    }
+
+    &:hover .user-favorite__list {
+      display: block;
+    }
+  }
+
+  .user-top {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    margin-top: 10px;
+    span {
+      font-family: $ProximaNova;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #7f8fa4;
+      margin-left: 8px;
+    }
+  }
+
+  .user-title {
+    @include title;
+    margin: 0;
+    word-break: break-all;
+  }
+
+  .user-counter {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    margin-top: 37px;
+  }
+
+  .user-counter__type {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .user-counter__number {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+
+  .user-counter__name {
+    font-family: $ProximaNova;
+    font-size: 12px;
+    line-height: 1.33;
+    text-align: center;
+    color: $text-color;
+  }
+
+  .user-btn-wrapper {
+    margin-top: 40px !important;
+    @include btn-center;
+    width: 240px;
+  }
+
+  .user-aboutMe {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .user-aboutMe__text {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+  }
+
+  .user-aboutMe__value {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+    word-break: break-word;
+  }
+
+  .user-region {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #bfc7d1;
+    margin-top: 31px;
+  }
+}

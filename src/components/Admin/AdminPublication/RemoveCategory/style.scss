@@ -1,0 +1,59 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.category-remove__popup {
+  width: 417px;
+  padding: 48px 32px 32px 32px;
+  .category-remove__title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 1.27;
+    text-align: center;
+    color: $text-color;
+    margin: 0;
+  }
+
+  .category-remove__text {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    color: $text-color;
+    margin: 4px 0 0 0;
+  }
+
+  .adminCategory-remove__btns {
+    margin-top: 46px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+
+  .adminCategory-remove__btn {
+    @include btn-center;
+    width: 112px;
+    height: 40px;
+    border-radius: 4px;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .adminCategory-remove__cancel {
+    border: solid 1px $blue-color;
+    color: $blue-color;
+  }
+
+  .adminCategory-remove__save {
+    background-color: rgb(255, 0, 0);
+    color: #fff !important;
+  }
+}

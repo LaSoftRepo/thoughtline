@@ -1,0 +1,141 @@
+@import "../../../../../assets/styless/variables.scss";
+
+.authors-bookmark {
+  width: 100%;
+  height: 97px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: flex-start;
+  border-bottom: 1px solid #f2f3f5;
+  @media screen and (max-width: $sm) {
+    width: 300px;
+    height: auto;
+    margin: 0 auto;
+    flex-direction: column;
+  }
+
+  .authors-bookmark__container {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    cursor: pointer;
+    img {
+      width: 100%;
+      min-width: 64px;
+      height: 100%;
+      -o-object-fit: cover;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  }
+
+  .authors-bookmark__info {
+    margin-left: 40px;
+    width: 100%;
+    @media screen and (max-width: $lg) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-left: 20px;
+    }
+  }
+
+  .authors-bookmark__name {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    color: $text-color;
+    cursor: pointer;
+    @media screen and (max-width: $sm) {
+      margin: 5px 0;
+    }
+  }
+
+  .authors-bootom {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    width: 100%;
+    @media screen and (max-width: $sm) {
+      flex-direction: column;
+    }
+  }
+
+  .authors-left {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    @media screen and (max-width: $sm) {
+      margin: 7px 0;
+    }
+  }
+
+  .author-book {
+    width: 24px;
+    height: 24px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+
+  .author-counter {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #7f8fa4;
+    margin-left: 16px;
+  }
+
+  .author-top {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    margin: 0 25px;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #7f8fa4;
+    span {
+      margin-left: 16px;
+    }
+  }
+
+  .remove-authors {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $blue-color;
+    cursor: pointer;
+    white-space: nowrap;
+    @media screen and(max-width: $lg) {
+      font-size: 16px;
+    }
+    @media screen and(max-width: $sm) {
+      margin-bottom: 10px;
+    }
+  }
+}

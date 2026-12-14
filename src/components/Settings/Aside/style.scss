@@ -1,0 +1,73 @@
+@import "../../../assets/styless/variables.scss";
+
+.setting-side {
+  width: 224px;
+  padding-top: 40px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-flex: 1;
+  -ms-flex: 1 0 auto;
+  flex: 1 0 auto;
+
+  @media screen and (max-width: $lg) {
+    display: none;
+  }
+
+  .side-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .side-list__item {
+    height: 30px;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+    color: $text-color;
+    cursor: pointer;
+    &:hover {
+      color: $blue-color;
+    }
+  }
+
+  .side-list__link {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    &.active {
+      color: $blue-color;
+      &:after {
+        content: url("../../../assets/svg/triagle.svg");
+        width: 0;
+        height: 0;
+        position: absolute;
+        margin-top: 3px;
+      }
+    }
+  }
+
+  .side-popup {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 16px;
+    font-weight: 600;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.5;
+    letter-spacing: normal;
+    color: $blue-color;
+    cursor: pointer;
+    &.side-first {
+      margin-top: 40px;
+    }
+  }
+}

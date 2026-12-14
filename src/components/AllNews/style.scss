@@ -1,0 +1,100 @@
+@import "../../assets/styless/mixins.scss";
+@import "../../assets/styless/variables.scss";
+
+.allNews-page {
+  @include contentSize;
+  padding: 0 7px;
+  margin: 32px auto;
+
+  @media screen and (max-width: $lg) {
+    max-width: $sm;
+  }
+
+  .allnews-title {
+    @include title;
+  }
+
+  .last-and-popular {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    position: relative;
+    @media screen and (max-width: $lg) {
+      -webkit-box-orient: vertical;
+      -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+      flex-direction: column;
+    }
+  }
+
+  .allNews-last {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+  }
+
+  .allNews-popular {
+    width: 280px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    @media screen and (max-width: $lg) {
+      width: 100%;
+    }
+  }
+
+  .allNews-block {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+
+  .allNews-date {
+    position: absolute;
+    z-index: 5;
+    -webkit-transform: translateX(-100px);
+    -ms-transform: translateX(-100px);
+    transform: translateX(-100px);
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+
+    @media screen and (max-width: 1290px) {
+      -webkit-transform: translate(0, -20px);
+      -ms-transform: translate(0, -20px);
+      transform: translate(0, -20px);
+    }
+
+    @media screen and (max-width: $lg) {
+      -webkit-transform: translate(0, -20px);
+      -ms-transform: translate(0, -20px);
+      transform: translate(0, -20px);
+    }
+  }
+
+  .allNews-date__popular {
+    display: none;
+    @media screen and (max-width: $lg) {
+      display: block;
+    }
+  }
+}

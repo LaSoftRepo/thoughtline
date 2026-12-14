@@ -1,0 +1,75 @@
+@import "../../../../../assets/styless/mixins.scss";
+@import "../../../../../assets/styless/variables.scss";
+
+.detailPoll-dropdown {
+  max-width: 464px;
+  height: 40px;
+  border-radius: 4px;
+  background-color: #e5e9ed;
+  padding: 7px 16px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-bottom: 8px;
+  position: relative;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  cursor: pointer;
+  &__title {
+    @include cut;
+    width: 85%;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+
+  .detailPoll-ico {
+    position: absolute;
+    right: 16px;
+  }
+
+  .detailPoll-dropdown__list {
+    position: absolute;
+    top: 90%;
+    max-height: 300px;
+    overflow: auto;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    background-color: #e5e9ed;
+  }
+
+  .detailPoll-link {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    padding-left: 16px;
+    height: 40px;
+
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+    img {
+      width: 16px;
+      height: 16px;
+      -o-object-fit: cover;
+      object-fit: cover;
+      margin-right: 8px;
+      border-radius: 50%;
+    }
+    &:hover {
+      font-family: $ProximaNova;
+      font-weight: 600;
+    }
+  }
+}

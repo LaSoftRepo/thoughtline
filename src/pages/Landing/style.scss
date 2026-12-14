@@ -1,0 +1,57 @@
+@import "../../assets/styless/mixins.scss";
+@import "../../assets/styless/variables.scss";
+
+.landing-wrapper {
+  @include contentSize;
+  margin-top: 30px;
+  padding: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+
+  @media screen and (max-width: $lg) {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 20px;
+  }
+
+  @media screen and (max-width: $sm) {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin: 0 auto;
+  }
+
+  .order-section {
+    order: 2;
+    @media screen and (max-width: $lg) {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+  }
+}
+
+.logout-block {
+  max-width: 1100px;
+  height: auto;
+  margin: 0 auto;
+  padding: 0 7px;
+  margin-top: 20px;
+  .logout {
+    @include center;
+    width: 208px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: $blue-color;
+    cursor: pointer;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+}

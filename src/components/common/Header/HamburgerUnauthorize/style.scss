@@ -1,0 +1,108 @@
+@import "./../../../../assets/styless/variables.scss";
+@import "./../../../../assets/styless/mixins.scss";
+
+.unauthorize-menu {
+  max-width: $sm;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-top: 50px;
+
+  &__signUp {
+    @include btn-center;
+    width: 100%;
+    height: 40px;
+    border-radius: 4px;
+    background-color: $blue-color;
+    margin-bottom: 24px;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #ffffff;
+  }
+
+  &__text {
+    font-family: $ProximaNova;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #7f8fa4;
+    margin-bottom: 16px;
+  }
+
+  &__icons {
+    margin-bottom: 24px;
+    img {
+      width: 40px;
+      height: 40px;
+      -o-object-fit: contain;
+      object-fit: contain;
+      &:last-of-type {
+        margin-left: 30px;
+      }
+    }
+  }
+
+  .unauthorize-donate-wrapper {
+    margin: 30px 0;
+  }
+
+  &__alternate {
+    font-family: $ProximaNova;
+    font-size: 16px;
+    line-height: 1.5;
+    color: $text-color;
+    margin-bottom: 72px;
+  }
+
+  &__login {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    color: $blue-color;
+    margin-left: 8px;
+  }
+
+  &__rules {
+    width: 100%;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    color: $blue-color;
+  }
+
+  &__donate {
+    @include btn-center;
+    width: 288px;
+    height: 40px;
+    border-radius: 4px;
+    border: solid 1px $blue-color;
+    margin: 42px 0 24px;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $blue-color;
+  }
+
+  &__socials {
+    a {
+      width: 24px;
+      height: 24px;
+      &:last-of-type {
+        margin-left: 30px;
+      }
+    }
+  }
+}

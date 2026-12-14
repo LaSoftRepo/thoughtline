@@ -1,0 +1,86 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.admin-poll {
+  padding: 16px;
+
+  .table-poll {
+    padding: 16px 0;
+  }
+
+  thead tr,
+  tbody tr {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+
+  thead th {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: $ProximaNova;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+    cursor: pointer;
+
+    img {
+      margin-left: 8px;
+    }
+  }
+
+  .adminPoll-table__data {
+    width: 187px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .adminPoll-table__topic {
+    @include cut;
+    width: 100vw;
+    max-width: 423px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .adminPoll-table__period {
+    @include cut;
+    width: 25vw;
+    max-width: 270px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .adminDiscusion-table__status {
+    width: 120px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .adminDiscussion-pagination__wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+  }
+}

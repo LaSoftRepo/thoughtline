@@ -1,0 +1,37 @@
+@import "../../../../assets/styless/variables.scss";
+
+.left-message-block {
+  border-right: 2px solid #f2f3f5;
+  .message-search {
+    width: 304px;
+    height: 40px;
+    margin: 24px 0 8px 0;
+  }
+
+  .people-list__messages {
+    width: 312px;
+    max-height: 65vh;
+  }
+
+  .left-message__loadMore {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 80%;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    cursor: pointer;
+    margin: 0 auto;
+    margin-top: 15px;
+    border-top: 2px solid #f2f3f5;
+
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+}

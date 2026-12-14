@@ -1,0 +1,314 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.administrators {
+  .administrators-filters {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    padding: 16px;
+  }
+
+  .admin-filter__buttons {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+  }
+
+  .administrators-add {
+    width: 246px;
+    height: 40px;
+    border-radius: 4px;
+    border: solid 1px $blue-color;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 0 20px 0 16px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+
+    span {
+      font-family: $ProximaNova;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 1.5;
+      color: $blue-color;
+    }
+  }
+}
+
+.administrators-search {
+  width: 240px;
+  height: 40px;
+  background-color: #ffffff;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.administrators-search__icon {
+  position: absolute;
+  left: 20px;
+}
+
+.administrators-search__input {
+  width: 100%;
+  height: 100%;
+  padding-left: 45px;
+  border-radius: 4px;
+  border: solid 1px #e5e9ed;
+
+  font-family: $ProximaNova;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #7f8fa4;
+}
+
+.administrators-success__send {
+  position: fixed;
+  width: 698px;
+  height: 40px;
+  border-radius: 4px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  background-color: #9cdaa4;
+  padding: 0 16px;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%);
+
+  font-family: $ProximaNova;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.33;
+  color: #379c4b;
+}
+
+.table-wrap {
+  width: 100%;
+  text-align: center;
+  display: inline-block;
+  background-color: #fff;
+  padding: 16px;
+}
+
+table {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+table tr {
+  padding: 5px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ddd;
+}
+
+table th,
+table td {
+  padding: 10px;
+  text-align: left;
+}
+
+.administrators-tr th {
+  font-family: $ProximaNova;
+  font-size: 12px;
+  line-height: 1.33;
+  color: #7f8fa4;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.administrators-table__checkbox {
+  max-width: 5%;
+}
+
+.administrators-table__name {
+  max-width: 15%;
+}
+
+.administrators-table__lastname {
+  max-width: 20%;
+}
+
+.administrators-table__mail {
+  max-width: 40%;
+}
+
+.admin-pagination {
+  .admin-pagination__list {
+    list-style-type: none;
+    padding: 0;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+  }
+
+  .arrow-wrapper,
+  li {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin: 0 5px;
+  }
+
+  li > a {
+    @include btn-center;
+    width: 24px;
+    height: 24px;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+    outline: none;
+    cursor: pointer;
+  }
+
+  .pagination-active {
+    background-color: $blue-color;
+    border-radius: 50%;
+    a {
+      color: #fff;
+      font-weight: bold;
+    }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  table {
+    border: 0;
+  }
+  table thead {
+    display: none;
+  }
+  table tr {
+    margin-bottom: 10px;
+    display: block;
+    border: 2px solid #ddd;
+  }
+  table td {
+    display: block;
+    text-align: right;
+    border-bottom: 1px dotted #ccc;
+    border-right: 1px solid transparent;
+    font-family: $ProximaNova;
+    font-size: 12px;
+    line-height: 1.33;
+    color: $text-color;
+  }
+  table td:last-child {
+    border-bottom: 0;
+  }
+  table td:before {
+    content: attr(data-label);
+    float: left;
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+}
+
+.admin-select__all {
+  position: relative;
+  min-height: 18px;
+  color: #222529;
+  cursor: pointer;
+  font-size: 16px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  right: 7px;
+}
+
+.admin-select__all input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 16px;
+  width: 16px;
+  background-color: #eee;
+  border-radius: 4px;
+}
+
+.admin-select__all:hover input ~ .checkmark {
+  background-color: #ccc;
+}
+
+.admin-select__all input:checked ~ .checkmark {
+  background-color: $blue-color;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.admin-select__all input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.admin-select__all .checkmark:after {
+  left: 5px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}

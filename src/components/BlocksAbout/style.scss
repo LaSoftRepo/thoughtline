@@ -1,0 +1,76 @@
+@import "../../assets/styless/variables.scss";
+
+.blocks-about-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+
+  .about-block {
+    display: flex;
+    align-items: flex-end;
+    @media screen and (max-width: 850px) {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  .about-block-reverse {
+    justify-content: flex-end;
+    @media screen and (max-width: 850px) {
+      justify-content: flex-start;
+    }
+  }
+
+  .about-block-logo {
+    max-width: 500px;
+    @media screen and (max-width: $center-size) {
+      max-width: 100%;
+    }
+  }
+
+  .about-block-logo-reverse {
+    order: 1;
+    @media screen and (max-width: 850px) {
+      order: 0;
+    }
+  }
+
+  .block-about-list {
+    max-width: 340px;
+    padding: 0 20px;
+    ul {
+      padding-left: 30px;
+    }
+    li {
+      list-style-type: none;
+      position: relative;
+      font-family: $ProximaNova;
+      font-size: 16px;
+      color: #000000;
+      &:before {
+        content: "";
+        background-color: $blue-color;
+        position: absolute;
+        top: 12px;
+        left: -30px;
+        transform: translateY(-50%);
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        display: inline-block;
+        margin: 0 20px 0 0;
+      }
+    }
+  }
+
+  .block-about-title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-weight: 600;
+    font-size: 36px;
+    color: $text-color;
+    margin: 24px 0;
+    text-transform: uppercase;
+  }
+}

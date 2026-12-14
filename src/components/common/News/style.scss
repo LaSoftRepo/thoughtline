@@ -1,0 +1,47 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.news-block {
+  width: 100%;
+  -webkit-box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+  box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+  background-color: #ffffff;
+  margin-bottom: 16px;
+  padding: 16px;
+  display: block;
+  padding-bottom: 32px;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  cursor: pointer;
+  position: relative;
+
+  .news-span__text {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+  }
+
+  .news-span__author {
+    color: $blue-color;
+    margin-left: 8px;
+  }
+
+  .news-block__mainImage {
+    width: 100%;
+    -o-object-fit: contain;
+    object-fit: contain;
+    margin-top: 16px;
+  }
+
+  .news-title {
+    @include continue;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    color: $text-color;
+    margin: 20px 0;
+  }
+}

@@ -1,0 +1,66 @@
+@import "../../../../../assets/styless/mixins.scss";
+@import "../../../../../assets/styless/variables.scss";
+
+.adminBusy-block {
+  max-width: 640px;
+  -webkit-box-shadow: 0 7px 18px -1px rgba(0, 0, 0, 0.13);
+  box-shadow: 0 7px 18px -1px rgba(0, 0, 0, 0.13);
+  background-color: #ffffff;
+  margin: 0 auto;
+  padding: 32px;
+  margin-top: 32px;
+
+  .adminBusy-text {
+    max-width: 393px;
+    height: 60px;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+    margin: 0 auto;
+    color: $text-color;
+  }
+
+  .adminBusy-wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin: 38px 0 38px 0;
+    img {
+      width: 24px;
+      height: 24px;
+      -o-object-fit: contain;
+      object-fit: contain;
+      margin-right: 8px;
+    }
+  }
+
+  .adminBusy-span {
+    font-family: $ProximaNova;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+  }
+
+  .adminBusy-btnBack {
+    @include center;
+    width: 161px;
+    height: 40px;
+    border-radius: 4px;
+    border: solid 1px $blue-color;
+    margin: 0 auto;
+
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $blue-color;
+  }
+}

@@ -1,0 +1,100 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.own-tr > div {
+  text-align: left;
+}
+
+.publication-pagination {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+.own-tr {
+  height: 40px;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  border-bottom: 2px solid #f8f9fa;
+  cursor: pointer;
+  .own-tr__child {
+    padding-left: 16px;
+  }
+
+  .own-td__space {
+    width: 40px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+  }
+
+  .own-td__data {
+    width: 130px;
+    font-family: $ProximaNova;
+    @include cut;
+  }
+
+  .own-td__author {
+    @include cut;
+    width: 220px;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    letter-spacing: normal;
+    color: $text-color;
+  }
+
+  .own-td__topic {
+    @include cut;
+    width: 330px;
+    span {
+      font-family: $ProximaNova;
+      font-size: 18px;
+      line-height: 1.5;
+      letter-spacing: normal;
+      color: $text-color;
+    }
+  }
+
+  .own-td__category {
+    @include cut;
+    width: 150px;
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    letter-spacing: normal;
+    color: $text-color;
+  }
+
+  .own-td__status {
+    width: 170px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    span {
+      @include cut;
+      width: 90px;
+      margin-left: 8px;
+      font-family: $ProximaNova;
+      font-size: 12px;
+      line-height: 1.33;
+      color: #7f8fa4;
+    }
+  }
+}

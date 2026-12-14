@@ -1,0 +1,18 @@
+@import "../../../../../assets/styless/variables.scss";
+
+.messageArea-data {
+  font-family: $ProximaNova;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: center;
+  color: #7f8fa4;
+}
+
+.messageArea-item__owner::-moz-selection {
+  background: #7f8fa4;
+}
+
+.messageArea-item__owner::selection {
+  background: #7f8fa4;
+}

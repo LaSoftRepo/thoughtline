@@ -1,0 +1,32 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.space-block {
+  margin-top: 20px;
+  @media screen and (max-width: $xs) {
+    width: 100%;
+  }
+}
+
+.all-top-btn {
+  @include center;
+  cursor: pointer;
+  width: 178px;
+  height: 40px;
+  border-radius: 4px;
+  background-color: $blue-color;
+  font-family: $ProximaNova;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: center;
+  color: #ffffff;
+}
+
+.recomendation-thoughtLine {
+  font-family: $ProximaNova;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 1.23;
+  color: $text-color;
+}

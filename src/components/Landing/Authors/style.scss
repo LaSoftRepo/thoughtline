@@ -1,0 +1,67 @@
+@import "../../../assets/styless/variables.scss";
+
+.authors-page {
+  width: $center-size;
+  margin: 0 auto;
+
+  @media screen and (max-width: $sm) {
+    width: 100%;
+    padding: 0 16px;
+    margin-top: 30px;
+  }
+
+  .authors-title {
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 1.27;
+    color: $text-color;
+    margin: 0;
+  }
+}
+
+.authors-list__scroll::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+.authors-list {
+  padding: 0;
+  margin: 20px 0;
+  list-style-type: none;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  .authors-list__item {
+    margin-right: 10px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: $ProximaNova;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+    &:nth-child(odd) {
+      cursor: pointer;
+    }
+  }
+  .authors-list__active {
+    color: $blue-color;
+  }
+}
+
+.test {
+  border: 1px solid black;
+  height: 100px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}

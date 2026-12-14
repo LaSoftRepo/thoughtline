@@ -1,0 +1,37 @@
+@import "../../../../assets/styless/mixins.scss";
+@import "../../../../assets/styless/variables.scss";
+
+.adminDiscusion-row {
+  height: 40px;
+  .adminPoll-table__data {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+
+  .adminPoll-table__topic {
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+
+  .adminPoll-table__period {
+    font-family: $ProximaNova;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+  }
+
+  .adminDiscusion-table__status {
+    font-family: $ProximaNova;
+    font-size: 12px;
+    line-height: 1.33;
+    color: #7f8fa4;
+  }
+}
+
+.adminPoll-row {
+  cursor: pointer;
+}

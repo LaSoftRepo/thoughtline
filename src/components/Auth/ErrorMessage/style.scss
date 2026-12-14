@@ -1,0 +1,6 @@
+@import "../../../assets/styless/mixins.scss";
+
+.agree-with__rulles {
+  @include title;
+  padding: 20px 30px;
+}

@@ -1,0 +1,131 @@
+@import "../../../assets/styless/mixins.scss";
+@import "../../../assets/styless/variables.scss";
+
+.administrators-filters__left {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+
+  .admin-export__file {
+    width: 173px;
+    height: 40px;
+    border-radius: 4px;
+    border: solid 1px $blue-color;
+    margin-left: 15px;
+    padding: 8px 20px 8px 16px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    cursor: pointer;
+    span {
+      font-family: $ProximaNova;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 1.5;
+      color: $blue-color;
+    }
+  }
+}
+
+.admin-action__btn {
+  width: auto;
+  height: 40px;
+  border-radius: 4px;
+  border: solid 1px $blue-color;
+  margin-left: 10px;
+  padding: 8px 8px;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  cursor: pointer;
+
+  font-family: $ProximaNova;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+  color: $blue-color;
+}
+
+.admin-user__dropdown {
+  position: relative;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  .admin-filter {
+    width: 248px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: #f8f9fa;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 7px 16px;
+
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+  }
+
+  .admin-hidden__menu {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    position: absolute;
+  }
+
+  .admin-hidden__item {
+    width: 248px;
+    height: 48px;
+    padding: 7px 16px;
+    border-radius: 4px;
+    -webkit-box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+    box-shadow: 0 7px 18px -1px rgba(39, 39, 39, 0.08);
+    background-color: #ffffff;
+    z-index: 100;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    position: relative;
+
+    font-family: $ProximaNova;
+    font-size: 18px;
+    line-height: 1.5;
+    color: $text-color;
+
+    &:hover {
+      background-color: #f8f9fa;
+    }
+  }
+}
