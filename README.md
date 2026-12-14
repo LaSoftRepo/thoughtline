@@ -41,6 +41,6 @@ The app runs at http://localhost:3000.
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The license does not grant rights to the ThoughtLine name or logos.
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 Copyright 2026 LaSoft.
